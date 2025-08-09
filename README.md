@@ -1,2 +1,2 @@
 # 30-Days-of-python-
-This are are my solution to the exercises of 30 days python crash course
+These are are my solutions to the exercises of 30 days python crash course
